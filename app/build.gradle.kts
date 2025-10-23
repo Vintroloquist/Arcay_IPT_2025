@@ -32,6 +32,15 @@ android {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
     }
+
+    applicationVariants.all { 
+        if (buildType.name == "debug") {
+            outputs.forEach { output ->
+                val outputImpl = output as? com.android.build.gradle.internal.api.BaseVariantOutputImpl
+                outputImpl?.outputFileName = "Arcay_IPT_App.apk"
+            }
+        }
+    }
 }
 
 dependencies {
