@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "310741184741",
+    "project_id": "arcay-ipt2025",
+    "storage_bucket": "arcay-ipt2025.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:310741184741:android:5987da78da59d76b03e40c",
+        "android_client_info": {
+          "package_name": "com.example.arcay_ipt2025"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwKVOIdYRQVmqaI8rla1ZlkQ4wQ8HXdLI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
